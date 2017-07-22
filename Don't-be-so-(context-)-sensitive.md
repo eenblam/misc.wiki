@@ -1,0 +1,1 @@
+A brief talk on langsec, given by a person who's slowly learning about it.
