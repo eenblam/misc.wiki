@@ -1,4 +1,4 @@
-learn.sparkfun.com has been a great resource, but ~I haven't found a good entry point~ [Beginning Embedded Electronics - 1](https://www.sparkfun.com/tutorials/57) looks like a good entry point.
+learn.sparkfun.com has been a great resource, ~but I haven't found a good entry point~ and [Beginning Embedded Electronics - 1](https://www.sparkfun.com/tutorials/57) looks like a good entry point.
 
 Electricity:
 - [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
