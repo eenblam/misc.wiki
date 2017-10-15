@@ -9,10 +9,9 @@ Electricity:
     - [How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter)
 - [Unregulated Power Supply](https://www.sparkfun.com/tutorials/103)
 
-[Analog vs. Digital](https://learn.sparkfun.com/tutorials/analog-vs-digital)
-
-[Serial Communication](https://learn.sparkfun.com/tutorials/serial-communication/all) covers "how things go on the line."
-
-[Parallel Communication]() - what if we had a line for each bit in the byte?
+Using electricity to say stuff:
+- [Analog vs. Digital](https://learn.sparkfun.com/tutorials/analog-vs-digital)
+- [Serial Communication](https://learn.sparkfun.com/tutorials/serial-communication/all) covers "how things go on the line."
+- [Parallel Communication]() - what if we had a line for each bit in the byte?
 
 [Reading Schematics](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic)
