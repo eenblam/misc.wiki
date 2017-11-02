@@ -1,3 +1,8 @@
+Currently, Youtube, allaboutcircuits.com, and learn.sparkfun.com are my go-to's.
+
+Note that All About Circuits has both [video lectures](https://www.allaboutcircuits.com/video-lectures/) and [a textbook](https://www.allaboutcircuits.com/textbook/) available.
+
+## Unsorted-ish
 learn.sparkfun.com has been a great resource, ~but I haven't found a good entry point~ and [Beginning Embedded Electronics - 1](https://www.sparkfun.com/tutorials/57) looks like a good entry point.
 
 Electricity:
